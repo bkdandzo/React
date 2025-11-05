@@ -13,7 +13,7 @@ const Card = () => {
 
       <p class="bg-sky-500/75 pb-5 text-2xl text-center shadow-2xl">
         Welcome to Dan-Kay's Instrument Hub, where you can find the perfect
-        instrument to bring your music to life.
+        instrument to bring your music to life .
       </p>
 
       <div class="grid grid-cols-4 bg-white gap-4 ml-7 mr-7 mt-5 p-5">
