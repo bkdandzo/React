@@ -1,16 +1,70 @@
-# React + Vite
+# DentaCare
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clone of a dental clinic website, which I built while learning React at CodeTrain Africa.
 
-Currently, two official plugins are available:
+I first built the page as a [single HTML file](https://github.com/bkdandzo/DentaCare), then rebuilt it here as a React app split into components.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+> This is a learning project. The clinic, doctors and reviews are sample content, and the original design is not mine.
 
-## React Compiler
+## What's on the page
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Component | What it shows |
+|---|---|
+| `Navbar` | Site navigation |
+| `Hero` | Opening banner and headline |
+| `Services` | Emergency contact, opening hours and a booking form |
+| `Servicesoffered` | The treatments on offer |
+| `Doctors` | The dental team |
+| `Testimonials` | Patient reviews |
+| `Blog` | Latest articles |
+| `Questions` | Frequently asked questions that open and close |
+| `Contact` | Contact form and clinic details |
+| `Footer` | Quick links and services |
 
-## Expanding the ESLint configuration
+`src/App.jsx` puts the components together in page order.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Built with
+
+- React 19
+- Vite
+- Tailwind CSS 4
+- Font Awesome icons
+
+## Run it on your computer
+
+You need [Node.js](https://nodejs.org/) and [Yarn](https://classic.yarnpkg.com/).
+
+```bash
+git clone --branch React-JS-Week-4-Class-Exercise --single-branch https://github.com/bkdandzo/React.git
+cd React
+yarn install
+cd DentaCare
+yarn install
+yarn dev
+```
+
+You need both installs: Tailwind CSS is listed in the main folder's `package.json`, and everything else is in `DentaCare`.
+
+## What I practised
+
+- Turning one long HTML page into smaller React components
+- Importing components and putting them together in `App.jsx`
+- Styling with Tailwind CSS utility classes
+- Setting up a React project with Vite
+
+## Current limitations
+
+- The forms are for display only and don't send or save anything.
+- The layout is designed for desktop and isn't adapted for phones yet.
+- The footer links are placeholders.
+
+## Next steps
+
+- Make the layout responsive
+- Replace repeated cards with reusable components that take props
+- Use `className` instead of `class` in every component
+- Add form validation and more descriptive image text
+
+## Author
+
+Bless Kojo Dandzo · [GitHub](https://github.com/bkdandzo)
