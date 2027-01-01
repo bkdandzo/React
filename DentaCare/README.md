@@ -5,6 +5,8 @@ A clone of a dental clinic website, which I built while learning React at CodeTr
 I first built the page as a [single HTML file](https://github.com/bkdandzo/DentaCare), then rebuilt it here as a React app split into components.
 
 > This is a learning project. The clinic, doctors and reviews are sample content, and the original design is not mine.
+>
+> It is one of my early React projects. I have kept the code as I first wrote it, to show my progress.
 
 ## What's on the page
 
@@ -58,7 +60,7 @@ You need both installs: Tailwind CSS is listed in the main folder's `package.jso
 - The layout is designed for desktop and isn't adapted for phones yet.
 - The footer links are placeholders.
 
-## Next steps
+## What I would do differently now
 
 - Make the layout responsive
 - Replace repeated cards with reusable components that take props
